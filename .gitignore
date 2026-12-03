@@ -41,3 +41,6 @@ __pycache__
 
 # Env files
 .env
+
+# Local teacher credential configuration
+/src/teachers.json
